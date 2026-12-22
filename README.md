@@ -32,11 +32,13 @@ We will test matrices with different singular value distributions:
 
 ## Evaluation Metrics
 
-- Relative Frobenius error
-- Approximation error compared with optimal truncated SVD
-- Execution time
-- Memory usage
-- Matrix multiplication cost
+We evaluate the algorithms using three main metrics:
+
+1. **Relative Frobenius Error:** Measures the approximation accuracy of the computed low-rank matrix.
+2. **Error Ratio Compared with Optimal Truncated SVD:** Measures how close Randomized SVD is to the optimal rank-k approximation.
+3. **Execution Time:** Measures the computational time required by each algorithm.
+
+Memory usage and detailed matrix multiplication costs are not directly measured in the current experiments and are left for future work.
 
 ## Project Structure
 
