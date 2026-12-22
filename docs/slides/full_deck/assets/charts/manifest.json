@@ -1,0 +1,51 @@
+{
+  "p07_spectra_triptych": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p07_spectra_triptych.png",
+    "width_px": 3669,
+    "height_px": 1005,
+    "dpi": 300,
+    "statistic": "analytical_singular_values_j1_to_30"
+  },
+  "p09_relative_error_triptych": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p09_relative_error_triptych.png",
+    "width_px": 3669,
+    "height_px": 1125,
+    "dpi": 300,
+    "statistic": "mean_relative_frobenius_error_over_3_repeats"
+  },
+  "p10_excess_error_log": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p10_excess_error_log.png",
+    "width_px": 2115,
+    "height_px": 1425,
+    "dpi": 300,
+    "statistic": "max_excess_frobenius_pct_per_spectrum_q_display_floor_1e-10"
+  },
+  "p11_subspace_angles": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p11_subspace_angles.png",
+    "width_px": 2055,
+    "height_px": 1395,
+    "dpi": 300,
+    "statistic": "mean_of_run_max_left_principal_angles_deg_n9"
+  },
+  "p12_slow_q2_dist": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p12_slow_q2_dist.png",
+    "width_px": 1800,
+    "height_px": 534,
+    "dpi": 300,
+    "statistic": "individual_run_max_left_principal_angles_slow_q2_n9"
+  },
+  "p13_runtime_dumbbell": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p13_runtime_dumbbell.png",
+    "width_px": 2025,
+    "height_px": 1365,
+    "dpi": 300,
+    "statistic": "primary_median_runtime_ms_q2_vs_exact_n9"
+  },
+  "p14_controlled_timing": {
+    "path": "C:\\Users\\w5782\\Desktop\\作业\\高维数据分析\\大作业\\C05-Randomized-SVD\\docs\\slides\\full_deck\\assets\\charts\\p14_controlled_timing.png",
+    "width_px": 2085,
+    "height_px": 1365,
+    "dpi": 300,
+    "statistic": "controlled_single_thread_median_and_iqr_ms_1000x800_fast_10_rounds"
+  }
+}

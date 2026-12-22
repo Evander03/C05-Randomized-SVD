@@ -34,3 +34,6 @@ htmlcov/
 build/
 dist/
 *.egg-info/
+
+# Local slide render preview PNGs (reproducible via export_previews.py)
+docs/slides/full_deck/output/previews/
