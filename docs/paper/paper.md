@@ -205,6 +205,50 @@ However, additional iterations require more matrix multiplications and therefore
 
 ### 3.1 Matrix Generation
 
+To evaluate the performance of the algorithms under different spectral conditions, we generate synthetic matrices with three types of singular value distributions.
+
+Each matrix is constructed using the form
+
+\[
+A=U\Sigma V^T
+\]
+
+where \(U\) and \(V\) are orthogonal matrices generated through QR decomposition of random Gaussian matrices. The diagonal entries of \(\Sigma\) are prescribed singular values.
+
+We consider three spectrum types:
+
+**1. Fast-decaying spectrum.**
+
+The singular values decrease exponentially:
+
+\[
+\sigma_i=\exp(-i/5)
+\]
+
+This distribution represents matrices whose dominant singular components contain most of the matrix information.
+
+**2. Slowly decaying spectrum.**
+
+The singular values decrease according to
+
+\[
+\sigma_i=\frac{1}{\sqrt{i+1}}
+\]
+
+This distribution makes it more difficult to distinguish the dominant singular components from the remaining components.
+
+**3. Spectrum with a clear gap.**
+
+The first 10 singular values are set to 1, while all remaining singular values are set to 0.1. This creates a clear spectral gap between the target subspace and the remaining directions.
+
+We test three matrix dimensions:
+
+- \(200\times100\)
+- \(500\times300\)
+- \(1000\times800\)
+
+These synthetic matrices allow us to examine how matrix size and singular value distribution affect approximation accuracy and computational performance.
+
 ### 3.2 Experimental Parameters
 
 ### 3.3 Evaluation Metrics
