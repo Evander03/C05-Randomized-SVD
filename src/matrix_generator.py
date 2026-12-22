@@ -34,7 +34,7 @@ def generate_matrix(m=200, n=100, spectrum="fast", seed=42):
     # Construct different singular value spectra.
     if spectrum == "fast":
         singular_values = np.exp(
-            -np.linspace(0, 5, rank)
+            -np.arange(rank) / 5.0
         )
 
     elif spectrum == "slow":
