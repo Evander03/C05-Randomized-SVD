@@ -333,11 +333,11 @@ Memory usage and detailed matrix multiplication costs are not directly measured 
 
 ### 3.4 Experimental Environment
 
-The experiments are implemented in Python 3.13.9. The main numerical computations use NumPy, while Matplotlib is used to generate figures and Pandas is used to process experimental results.
+All experiments were conducted on a local computer running **Windows 11 Home (Chinese version, 25H2, OS Build 26200.8655)**. The hardware configuration includes an **Intel Core i5-12450H processor** with 8 cores and 12 logical processors, and **16 GB of RAM**.
 
-The experiments are conducted on a local Windows-based computer. The exact CPU model, memory capacity, operating system version, and numerical library backend were not recorded. Therefore, the runtime results should be interpreted as measurements from the available experimental environment rather than universal performance benchmarks.
+The experiments were implemented in **Python 3.13.9**, using NumPy for numerical computations, Matplotlib for visualization, and Pandas for data processing. The experimental results were saved in CSV format, with a total of **162 experimental records**.
 
-To improve reproducibility, fixed random seeds are used in matrix generation and algorithm initialization. Each experimental configuration is repeated three times, and the reported runtime comparisons are based on these repeated measurements.
+The CPU model, core configuration, memory capacity, operating system version, and Python version are reported to provide a reproducible description of the experimental environment. The specific numerical library backend and other low-level hardware details were not separately recorded.
 
 ---
 
