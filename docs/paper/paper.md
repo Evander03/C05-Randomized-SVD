@@ -72,6 +72,39 @@ In this project, the first 10 singular components are of primary interest. They 
 
 ### 2.2 Truncated SVD
 
+Truncated SVD is obtained by retaining only the first \(k\) largest singular values and their corresponding singular vectors. Given the full SVD
+
+\[
+A=U\Sigma V^T
+\]
+
+the rank-\(k\) approximation is defined as
+
+\[
+A_k=U_k\Sigma_k V_k^T
+\]
+
+where \(U_k\), \(\Sigma_k\), and \(V_k\) contain only the first \(k\) singular components.
+
+According to the Eckart–Young–Mirsky theorem, the truncated SVD provides the best rank-\(k\) approximation to a matrix under both the Frobenius norm and the spectral norm.
+
+In the Frobenius norm, the approximation error is
+
+\[
+\|A-A_k\|_F=
+\sqrt{\sum_{j=k+1}^{r}\sigma_j^2}
+\]
+
+Therefore, the relative Frobenius error is
+
+\[
+E_{\mathrm{optimal}}=
+\frac{\sqrt{\sum_{j=k+1}^{r}\sigma_j^2}}
+{\sqrt{\sum_{j=1}^{r}\sigma_j^2}}
+\]
+
+In our experiments, \(k=10\). Exact Truncated SVD serves as the accuracy baseline for evaluating Randomized SVD. The error ratio is calculated by dividing the relative error of Randomized SVD by the optimal relative error. A ratio close to 1 indicates that the randomized method achieves an approximation close to the optimal rank-10 solution.
+
 ### 2.3 Randomized SVD
 
 ### 2.4 Power Iteration
