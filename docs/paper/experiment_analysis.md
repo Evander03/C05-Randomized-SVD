@@ -94,6 +94,10 @@ The results also reveal an important difference between spectrum types: fast-dec
 
 Overall, the experiments support the theoretical expectation that power iteration amplifies the contribution of dominant singular directions relative to smaller singular directions.
 
+![Relative Frobenius Error Comparison](../../results/figures/relative_error.png)
+
+*Figure 1. Relative Frobenius error under different power iteration counts and spectrum types.*
+
 ## 4. Runtime Analysis
 
 Randomized SVD reduces computational cost by projecting the original matrix into a lower-dimensional subspace before performing SVD.
