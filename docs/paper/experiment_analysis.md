@@ -120,6 +120,10 @@ However, the measured runtimes are not strictly monotonic because of system load
 
 Consequently, the results should be interpreted as evidence of an efficiency advantage under the current experimental environment, rather than as universal speedup guarantees.
 
+![Running Time Comparison](../../results/figures/running_time.png)
+
+*Figure 2. Runtime comparison between Exact SVD and Randomized SVD under different configurations.*
+
 ## 5. Discussion and Limitations
 
 Several important observations can be drawn from the experiments:
