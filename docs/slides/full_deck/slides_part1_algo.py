@@ -226,7 +226,7 @@ def build_p01(slide, ctx):
         (0.72, 6.42, 8.2, 0.72),
         [
             [("小组成员：", 14.0, "cobalt_mid", True, "cn"),
-             ("张泽龙（Part I · 算法原理与实现）   ·   王文杰（Part II · 实验验证与发现）", 14.0, "white", False, "cn")],
+             ("章泽龙（Part I · 算法原理与实现）   ·   王文杰（Part II · 实验验证与发现）", 14.0, "white", False, "cn")],
             [("代码仓库：github.com/Evander03/C05-Randomized-SVD   |   Python / NumPy / SciPy", 11.5, "muted", False, "mono")],
         ],
         line_spacing=1.30,
@@ -253,7 +253,7 @@ def build_p02(slide, ctx):
         title="研究动机：大规模高维矩阵截断 SVD 的瓶颈与三大研究问题",
         subtitle="以极低维度随机草图替代全量分解，系统评估精度、子空间保真度与效率边界",
         source="背景参考：Halko, Martinsson & Tropp (SIAM Review, 2011) · C05 项目框架",
-        presenter="主讲：张泽龙",
+        presenter="主讲：章泽龙",
     )
 
     # Left 5 cols: Motivation & Pain Point
@@ -281,7 +281,7 @@ def build_p02(slide, ctx):
         slide,
         (lx + 0.32, ly + 3.86, lw - 0.64, 1.06),
         [
-            [("Part I (P01–P05) · 张泽龙：", 12.5, "cobalt", True, "cn"),
+            [("Part I (P01–P05) · 章泽龙：", 12.5, "cobalt", True, "cn"),
              ("理论基础、随机 SVD 流程与幂迭代原理", 12.5, "body", False, "cn")],
             [("Part II (P06–P15) · 王文杰：", 12.5, "vermilion", True, "cn"),
              ("162 条实验复现、谱分化、子空间反例与效率验证", 12.5, "body", False, "cn")],
@@ -351,7 +351,7 @@ def build_p03(slide, ctx):
         title="SVD 与 Eckart–Young–Mirsky 定理：低秩逼近的理论下界",
         subtitle="截断前 k 个奇异三元组给出任意秩-k 近似的 Frobenius 最优解，也是本实验的精确基准",
         source="实现基准：src/exact_svd.py 调用 np.linalg.svd(A, full_matrices=False)（LAPACK _gesdd）",
-        presenter="主讲：张泽龙",
+        presenter="主讲：章泽龙",
     )
 
     # Top-left (7 cols): Native SVD Decomposition Dimension Diagram
@@ -448,7 +448,7 @@ def build_p04(slide, ctx):
         title="随机 SVD 四步架构：将 1000×800 压缩至 15×800 的确定性分解",
         subtitle="两阶段解耦：阶段 A 借助过采样随机草图捕获列空间，阶段 B 在低维子空间内执行精确 SVD",
         source="核心代码：src/randomized_svd.py（k = 10, p = 5, ℓ = k + p = 15）",
-        presenter="主讲：张泽龙",
+        presenter="主讲：章泽龙",
     )
 
     # Stage headers
@@ -527,7 +527,7 @@ def build_p05(slide, ctx):
         title="幂迭代与交替 QR 稳定化：如何衰减尾部奇异值干扰？",
         subtitle="将截断边界比值 ρ = σₖ₊₁ / σₖ 衰减为 ρ²q⁺¹，并用每步正交化防止浮点下溢失正交",
         source="核心代码：src/power_iteration.py · 下一部分由王文杰汇报系统实验验证",
-        presenter="主讲：张泽龙",
+        presenter="主讲：章泽龙",
     )
 
     # Left 6 cols: Spectral Weight Attenuation Principle + Table of ρ^(2q+1)

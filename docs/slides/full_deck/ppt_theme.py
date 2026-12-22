@@ -303,7 +303,7 @@ def init_content_slide(
     title: str,
     subtitle: Optional[str] = None,
     source: str = "C05 · Randomized SVD & Power Iteration",
-    presenter: str = "张泽龙 / 王文杰",
+    presenter: str = "章泽龙 / 王文杰",
 ):
     """Initialize a standard light academic slide (P02-P15) with header & footer."""
     set_slide_bg(slide, "bg_light")
