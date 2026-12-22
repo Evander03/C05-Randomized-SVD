@@ -2,11 +2,11 @@
 
 ## Randomized SVD and Power Iteration: An Experimental Study
 
-**Course:** C05
+**Course:** analysis and computation of high-dimensional data
 
 **Project Type:** Final Research Project
 
-**Authors:** Evander Zhang, Wang Wenjie
+**Authors:** Zhang Zelong, Wang Wenjie
 
 **Date:** December 2026
 
@@ -45,6 +45,30 @@ The contributions of this project are threefold. First, we implement and compare
 ## 2. Background and Algorithms
 
 ### 2.1 Singular Value Decomposition
+
+For any real matrix \(A \in \mathbb{R}^{m \times n}\), the Singular Value Decomposition (SVD) expresses the matrix as
+
+\[
+A = U\Sigma V^T
+\]
+
+where:
+
+- \(U \in \mathbb{R}^{m \times m}\) is an orthogonal matrix whose columns are the left singular vectors.
+- \(\Sigma \in \mathbb{R}^{m \times n}\) is a diagonal rectangular matrix containing the singular values.
+- \(V \in \mathbb{R}^{n \times n}\) is an orthogonal matrix whose columns are the right singular vectors.
+
+The singular values are non-negative and are conventionally arranged in descending order:
+
+\[
+\sigma_1 \geq \sigma_2 \geq \cdots \geq \sigma_r \geq 0
+\]
+
+where \(r=\min(m,n)\).
+
+The singular values describe the importance of different directions in the matrix. Larger singular values correspond to directions that contribute more strongly to the matrix, while smaller singular values represent less dominant components.
+
+In this project, the first 10 singular components are of primary interest. They represent the dominant low-rank structure that the approximation algorithms aim to capture.
 
 ### 2.2 Truncated SVD
 
