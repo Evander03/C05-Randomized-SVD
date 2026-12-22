@@ -107,6 +107,70 @@ In our experiments, \(k=10\). Exact Truncated SVD serves as the accuracy baselin
 
 ### 2.3 Randomized SVD
 
+Randomized SVD approximates the dominant singular components of a matrix by first identifying a low-dimensional subspace through random projection.
+
+Given a matrix \(A \in \mathbb{R}^{m \times n}\), the algorithm generates a random Gaussian test matrix
+
+\[
+\Omega \in \mathbb{R}^{n \times l}
+\]
+
+where \(l=k+p\). Here, \(k\) is the target rank and \(p\) is the oversampling parameter. In our experiments, \(k=10\) and \(p=5\), so \(l=15\).
+
+The main steps are as follows:
+
+**Step 1: Random projection.**
+
+Multiply the original matrix by the random test matrix:
+
+\[
+Y=A\Omega
+\]
+
+The resulting matrix \(Y\) contains information about the dominant column space of \(A\).
+
+**Step 2: Orthonormalization.**
+
+Apply QR decomposition to obtain an orthonormal basis:
+
+\[
+Y=QR
+\]
+
+The columns of \(Q\) form an approximate basis for the range of \(A\).
+
+**Step 3: Matrix compression.**
+
+Project the original matrix onto the lower-dimensional subspace:
+
+\[
+B=Q^TA
+\]
+
+This produces a smaller matrix \(B\), whose leading singular components approximate those of the original matrix.
+
+**Step 4: Small SVD and reconstruction.**
+
+Compute the SVD of the compressed matrix:
+
+\[
+B=\widetilde{U}\Sigma V^T
+\]
+
+Then recover the approximate left singular vectors:
+
+\[
+U=Q\widetilde{U}
+\]
+
+Finally, retain only the first \(k\) singular components to construct the rank-\(k\) approximation:
+
+\[
+A_k\approx U_k\Sigma_k V_k^T
+\]
+
+By performing the main decomposition on a smaller matrix, Randomized SVD can reduce computational costs compared with computing the full SVD of the original matrix.
+
 ### 2.4 Power Iteration
 
 ## 3. Experimental Setup
