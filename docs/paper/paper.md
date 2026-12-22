@@ -333,11 +333,9 @@ Memory usage and detailed matrix multiplication costs are not directly measured 
 
 ### 3.4 Experimental Environment
 
-All experiments were conducted on a local computer running **Windows 11 Home (Chinese version, 25H2, OS Build 26200.8655)**. The hardware configuration includes an **Intel Core i5-12450H processor** with 8 cores and 12 logical processors, and **16 GB of RAM**.
+All experiments were conducted on a local computer running **Windows 11**. The hardware configuration includes an **Intel Core i5-12450H processor** with 8 cores and 12 logical processors, and **16 GB of RAM**.
 
 The experiments were implemented in **Python 3.13.9**, using NumPy for numerical computations, Matplotlib for visualization, and Pandas for data processing. The experimental results were saved in CSV format, with a total of **162 experimental records**.
-
-The CPU model, core configuration, memory capacity, operating system version, and Python version are reported to provide a reproducible description of the experimental environment. The specific numerical library backend and other low-level hardware details were not separately recorded.
 
 ---
 
@@ -467,15 +465,11 @@ The experiments consider three matrix dimensions, with the largest matrix being 
 
 Each experimental configuration is repeated only three times. Although fixed random seeds improve reproducibility, a larger number of repetitions would provide more reliable statistical estimates of approximation error and execution time.
 
-**4. Hardware-dependent runtime measurements.**
-
-Execution time depends on the CPU, memory, numerical libraries, and system workload. Since detailed hardware specifications and the numerical library backend were not recorded, the measured runtime differences should not be generalized to all computing environments.
-
-**5. Incomplete performance evaluation.**
+**4. Incomplete performance evaluation.**
 
 This study measures relative Frobenius error, error ratio, and execution time. Memory usage and detailed matrix multiplication costs are not directly measured. Including these metrics would provide a more comprehensive evaluation of computational efficiency.
 
-**6. Non-uniqueness of singular vectors in the spectral-gap case.**
+**5. Non-uniqueness of singular vectors in the spectral-gap case.**
 
 In the spectral-gap experiment, the first 10 singular values are identical. Consequently, individual singular vectors within the leading subspace are not uniquely determined. Therefore, approximation quality is evaluated through the reconstructed matrix and its Frobenius error rather than by comparing individual singular vectors.
 
