@@ -173,6 +173,34 @@ By performing the main decomposition on a smaller matrix, Randomized SVD can red
 
 ### 2.4 Power Iteration
 
+Power iteration is used to improve the quality of the approximate subspace obtained by Randomized SVD. It enhances the contribution of dominant singular directions relative to smaller ones.
+
+Conceptually, after \(q\) power iterations, the sampled matrix can be expressed as
+
+\[
+Y=(AA^T)^q A\Omega
+\]
+
+where \(q\) is the number of power iterations. Repeated multiplication increases the relative influence of larger singular values, making the dominant subspace easier to identify.
+
+In practice, explicitly forming \(AA^T\) is unnecessary and can be computationally expensive. Instead, the algorithm uses alternating matrix multiplications:
+
+\[
+Z=A^TQ
+\]
+
+\[
+Y=AZ
+\]
+
+QR decomposition is applied after each multiplication to maintain numerical stability and prevent the basis vectors from becoming poorly conditioned.
+
+The process is repeated \(q\) times. In our experiments, we test \(q=0,1,2,3,\) and \(5\) to investigate how iteration affects approximation accuracy and execution time.
+
+The effectiveness of power iteration depends on the singular value distribution. When there is a clear spectral gap, the dominant subspace can be identified quickly. When singular values decay slowly, more iterations are generally needed to achieve high accuracy.
+
+However, additional iterations require more matrix multiplications and therefore increase computational costs. This creates a trade-off between approximation accuracy and execution time.
+
 ## 3. Experimental Setup
 
 ### 3.1 Matrix Generation
