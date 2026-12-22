@@ -26,6 +26,22 @@ These findings suggest that Randomized SVD provides an effective balance between
 
 ## 1. Introduction
 
+Singular Value Decomposition (SVD) is one of the fundamental tools in numerical linear algebra. It decomposes a matrix into three matrices, revealing important information about its structure, rank, and dominant directions. SVD is widely used in applications such as dimensionality reduction, data compression, image processing, and scientific computing.
+
+However, computing the full SVD of a large matrix can require substantial computational resources. In many practical applications, the complete decomposition is unnecessary. Instead, only a small number of dominant singular components are needed to construct a low-rank approximation. Exact Truncated SVD provides an optimal approximation in the Frobenius norm, but obtaining it still requires computing the full or a substantial part of the decomposition.
+
+Randomized SVD offers an alternative approach. Rather than processing every direction of the original matrix, it uses a random test matrix to identify a low-dimensional subspace that captures most of the matrix's dominant information. The original matrix can then be projected onto this smaller subspace, where a much smaller SVD is performed. This approach can reduce computational costs while maintaining good approximation accuracy.
+
+Nevertheless, the quality of Randomized SVD depends on the singular value distribution of the matrix. When singular values decrease slowly, distinguishing the dominant subspace from the remaining directions can be more difficult. Power iteration can help address this problem by repeatedly amplifying the contribution of dominant singular directions.
+
+The main research question of this project is:
+
+**Can Randomized SVD use only 15 random directions to approximate the top 10 singular components accurately, and how does power iteration influence its accuracy and computational efficiency?**
+
+To investigate this question, we compare Exact Truncated SVD and Randomized SVD on synthetic matrices with different singular value distributions and dimensions. We also examine several power iteration counts to understand the relationship between approximation accuracy, spectral characteristics, and computational cost.
+
+The contributions of this project are threefold. First, we implement and compare Exact Truncated SVD and Randomized SVD. Second, we evaluate how different singular value distributions affect approximation quality. Third, we analyze how power iteration improves approximation accuracy and how this improvement relates to execution time.
+
 ## 2. Background and Algorithms
 
 ### 2.1 Singular Value Decomposition
