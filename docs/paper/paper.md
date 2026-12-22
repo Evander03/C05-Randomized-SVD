@@ -251,6 +251,40 @@ These synthetic matrices allow us to examine how matrix size and singular value 
 
 ### 3.2 Experimental Parameters
 
+The experiments are conducted using the following parameters.
+
+**Target rank and oversampling.**
+
+The target rank is set to \(k=10\), meaning that the algorithms aim to preserve the first 10 singular components. The oversampling parameter is set to \(p=5\). Therefore, the number of random directions is
+
+\[
+l=k+p=15.
+\]
+
+**Power iteration counts.**
+
+To investigate the effect of power iteration, we test five different values:
+
+\[
+q\in\{0,1,2,3,5\}.
+\]
+
+Here, \(q=0\) represents Randomized SVD without power iteration.
+
+**Matrix configurations.**
+
+We evaluate three spectrum types (fast decay, slow decay, and clear spectral gap) across three matrix dimensions:
+
+\[
+(200,100),\quad(500,300),\quad(1000,800).
+\]
+
+**Repeated experiments.**
+
+Each experimental configuration is repeated three times to reduce the influence of random variation and timing fluctuations. We use fixed random seeds to make matrix generation and algorithm initialization reproducible.
+
+The Exact Truncated SVD serves as the reference method, while Randomized SVD is evaluated under each power iteration setting.
+
 ### 3.3 Evaluation Metrics
 
 ### 3.4 Experimental Environment
