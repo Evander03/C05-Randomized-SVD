@@ -14,6 +14,14 @@
 
 ## Abstract
 
+Singular Value Decomposition (SVD) is an important technique in numerical linear algebra, but computing an exact decomposition can be computationally expensive for large matrices. This study investigates whether Randomized SVD can accurately approximate the top 10 singular components of a matrix using only 15 random directions, and examines how power iteration affects approximation accuracy and computational efficiency.
+
+We implement Exact Truncated SVD and Randomized SVD and evaluate them on synthetic matrices with three different singular value distributions: fast decay, slow decay, and a clear spectral gap. Experiments are conducted on three matrix sizes, with power iteration counts of 0, 1, 2, 3, and 5. Approximation quality is measured using relative Frobenius error and the error ratio compared with the optimal rank-10 approximation. Execution time is also recorded.
+
+The results show that Randomized SVD approaches the accuracy of Exact Truncated SVD as the number of power iterations increases. Matrices with fast-decaying spectra or a clear spectral gap generally converge more rapidly, while slowly decaying spectra require more iterations. Randomized SVD also demonstrates lower execution time in the tested configurations.
+
+These findings suggest that Randomized SVD provides an effective balance between approximation accuracy and computational efficiency for the matrices considered in this study.
+
 **Keywords:** Singular Value Decomposition; Randomized SVD; Power Iteration; Random Projection; Low-Rank Approximation
 
 ## 1. Introduction
