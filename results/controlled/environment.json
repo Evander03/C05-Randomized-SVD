@@ -1,0 +1,25 @@
+{
+  "os": "Windows 10 (10.0.26300)",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_processors": 16,
+  "python": "3.10.10",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "pandas": "2.3.3",
+  "blas_threads_requested": 1,
+  "blas_active": [
+    {
+      "internal_api": "openblas",
+      "user_api": "blas",
+      "num_threads": 1,
+      "version": "0.3.29"
+    }
+  ],
+  "spectrum": "fast",
+  "warmups": 2,
+  "rounds": 10,
+  "order_seed": 20261222,
+  "k": 10,
+  "oversampling": 5,
+  "ell": 15
+}
