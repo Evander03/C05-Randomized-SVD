@@ -1,0 +1,64 @@
+{
+    "experiment_type": "Course fixed main experiment",
+    "dataset": {
+        "file": "data.npz",
+        "key": "X",
+        "shape": [
+            180,
+            240
+        ],
+        "dtype": "float32",
+        "sha256": "e19f221307fc3b9e3280ca887e4b47f4e5d152bf91d0365b9c709d9be52e6e25"
+    },
+    "matrix_design": {
+        "generation_seed": 1701,
+        "singular_value_decay": "j^(-0.65)",
+        "note": "Metadata from the teacher-provided dataset specification."
+    },
+    "parameters": {
+        "target_rank_k": 10,
+        "oversampling": 5,
+        "sampling_dimension_ell": 15,
+        "power_iterations": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "random_seeds": [
+            17,
+            29,
+            43
+        ]
+    },
+    "experiment_count": 12,
+    "experiment_design": {
+        "pre_experiment_predictions": [
+            "At q=0, randomized SVD is expected to have a noticeable gap from the optimal rank-k approximation.",
+            "Increasing the number of power iterations is expected to reduce the approximation error ratio toward 1.",
+            "At q=2, the approximation is expected to be close to optimal while avoiding excessive matrix multiplications."
+        ],
+        "q2_selection_reason": "Compared with q=4, q=2 has lower computational cost. Together with q=0, q=1, and q=3, it forms a more uniform sequence for examining whether approximation accuracy approaches saturation after one additional power iteration."
+    },
+    "implementation": {
+        "power_iteration_order": [
+            "A.T @ Q",
+            "QR",
+            "A @ Z",
+            "QR"
+        ],
+        "explicit_AA_transpose": false,
+        "main_matrix_multiplications": {
+            "0": 2,
+            "1": 4,
+            "2": 6,
+            "3": 8
+        }
+    },
+    "environment": {
+        "python": "3.13.9",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "platform": "Windows-11-10.0.26200-SP0"
+    }
+}
