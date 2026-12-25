@@ -14,13 +14,13 @@
 
 ## Abstract
 
-Singular Value Decomposition (SVD) is an important technique in numerical linear algebra, but computing an exact decomposition can be computationally expensive for large matrices. This study investigates whether Randomized SVD can accurately approximate the top 10 singular components of a matrix using only 15 random directions, and examines how power iteration affects approximation accuracy and computational efficiency.
+Singular Value Decomposition (SVD) is an important technique in numerical linear algebra, but computing an exact decomposition can be computationally expensive for large matrices. This study investigates whether Randomized SVD can achieve a near-optimal rank-10 approximation using 15 random directions, and examines how power iteration affects approximation accuracy and computational efficiency.
 
-We implement Exact Truncated SVD and Randomized SVD and evaluate them on synthetic matrices with three different singular value distributions: fast decay, slow decay, and a clear spectral gap. Experiments are conducted on three matrix sizes, with power iteration counts of 0, 1, 2, 3, and 5. Approximation quality is measured using relative Frobenius error and the error ratio compared with the optimal rank-10 approximation. Execution time is also recorded.
+We implement Exact Truncated SVD and Randomized SVD and evaluate them on synthetic matrices with three different singular value distributions: fast decay, slow decay, and a clear spectral gap. Experiments cover three matrix sizes and five power iteration counts: 0, 1, 2, 3, and 5. Approximation quality is evaluated using relative Frobenius error and its ratio to the optimal rank-10 approximation. Execution time and leading singular subspace recovery are also examined.
 
-The results show that Randomized SVD approaches the accuracy of Exact Truncated SVD as the number of power iterations increases. Matrices with fast-decaying spectra or a clear spectral gap generally converge more rapidly, while slowly decaying spectra require more iterations. Randomized SVD also demonstrates lower execution time in the tested configurations.
+The results show that increasing the number of power iterations generally improves Frobenius reconstruction accuracy. For all three tested spectral distributions, configurations with two or more power iterations achieve error ratios within 1% of the optimal rank-10 approximation. Fast-decaying spectra and spectra with a clear gap converge more rapidly, whereas slowly decaying spectra require more iterations. However, near-optimal Frobenius reconstruction does not necessarily imply accurate recovery of the leading singular subspace, particularly for slowly decaying spectra. Randomized SVD also runs faster than the dense Exact Truncated SVD baseline in the tested configurations.
 
-These findings suggest that Randomized SVD provides an effective balance between approximation accuracy and computational efficiency for the matrices considered in this study.
+These findings demonstrate that 15 random directions can provide effective near-optimal rank-10 Frobenius approximations for the tested matrices. The effectiveness of the method depends on the singular value distribution, and its accuracy must be interpreted in terms of both reconstruction error and subspace recovery.
 
 **Keywords:** Singular Value Decomposition; Randomized SVD; Power Iteration; Random Projection; Low-Rank Approximation
 
